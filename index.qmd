@@ -59,8 +59,7 @@ toc: false
         <div class="stat-item"><span class="stat-num">8</span><span class="stat-label">Laboratorios</span></div>
         <div class="stat-item"><span class="stat-num">~300</span><span class="stat-label">Participantes</span></div>
         <div class="stat-item"><span class="stat-num">66</span><span class="stat-label">Municipios</span></div>
-        <div class="stat-item"><span class="stat-num">23</span><span class="stat-label">Ciudades<br>capitales</span></div>
-        <div class="stat-item"><span class="stat-num">24</span><span class="stat-label">Departamentos</span></div>
+        <div class="stat-item"><span class="stat-num">24</span><span class="stat-label">Departamentos<br>y sus capitales</span></div>
       </div>
     </div>
   </div>
