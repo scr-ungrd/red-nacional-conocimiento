@@ -1,0 +1,477 @@
+---
+title: "Red Nacional de Conocimiento del Riesgo"
+page-layout: custom
+toc: false
+---
+
+```{=html}
+<style>#title-block-header { display: none !important; }</style>
+
+<!-- HERO: diapositivas a la izquierda, título y descripción a la derecha -->
+<section class="nature-hero-section">
+  <div class="nature-hero-container red-hero">
+    <div class="nature-hero-visual">
+      <div class="slide-viewer" aria-roledescription="carrusel" aria-label="Presentación de la Red Nacional de Conocimiento del Riesgo">
+        <div class="slide-stage">
+          <figure class="slide is-active"><img src="images/diapositivas/d-02.jpg" alt="Diapositiva 1: Portada: Red Nacional de Conocimiento del Riesgo" loading="eager"></figure>
+          <figure class="slide"><img src="images/diapositivas/d-03.jpg" alt="Diapositiva 2: Importancia de una Red de Conocimiento del Riesgo" loading="lazy"></figure>
+          <figure class="slide"><img src="images/diapositivas/d-04.jpg" alt="Diapositiva 3: Objetivo y principios de la Red de Conocimiento" loading="lazy"></figure>
+          <figure class="slide"><img src="images/diapositivas/d-05.jpg" alt="Diapositiva 4: Cómo se construye la red: laboratorios territoriales" loading="lazy"></figure>
+          <figure class="slide"><img src="images/diapositivas/d-06.jpg" alt="Diapositiva 5: Dónde se realizan los laboratorios territoriales" loading="lazy"></figure>
+          <figure class="slide"><img src="images/diapositivas/d-07.jpg" alt="Diapositiva 6: Laboratorios territoriales" loading="lazy"></figure>
+          <figure class="slide"><img src="images/diapositivas/d-08.jpg" alt="Diapositiva 7: Resultados esperados de la Red de Conocimiento" loading="lazy"></figure>
+          <figure class="slide"><img src="images/diapositivas/d-09.jpg" alt="Diapositiva 8: Interacción de la Red con la Plataforma LMS" loading="lazy"></figure>
+          <figure class="slide"><img src="images/diapositivas/d-10.jpg" alt="Diapositiva 9: Articulación de la Red de Conocimiento con otras redes" loading="lazy"></figure>
+        </div>
+        <div class="slide-controls">
+          <button class="slide-btn" data-dir="-1" aria-label="Diapositiva anterior"><i class="bi bi-chevron-left"></i></button>
+          <div class="slide-dots">
+          <button class="slide-dot is-active" data-i="0" aria-label="Ir a la diapositiva 1"></button>
+          <button class="slide-dot" data-i="1" aria-label="Ir a la diapositiva 2"></button>
+          <button class="slide-dot" data-i="2" aria-label="Ir a la diapositiva 3"></button>
+          <button class="slide-dot" data-i="3" aria-label="Ir a la diapositiva 4"></button>
+          <button class="slide-dot" data-i="4" aria-label="Ir a la diapositiva 5"></button>
+          <button class="slide-dot" data-i="5" aria-label="Ir a la diapositiva 6"></button>
+          <button class="slide-dot" data-i="6" aria-label="Ir a la diapositiva 7"></button>
+          <button class="slide-dot" data-i="7" aria-label="Ir a la diapositiva 8"></button>
+          <button class="slide-dot" data-i="8" aria-label="Ir a la diapositiva 9"></button>
+          </div>
+          <span class="slide-count"><span id="slide-n">1</span> / 9</span>
+          <button class="slide-btn" data-dir="1" aria-label="Diapositiva siguiente"><i class="bi bi-chevron-right"></i></button>
+        </div>
+      </div>
+    </div>
+
+    <div class="nature-hero-content">
+      <h1 class="nature-hero-title">Red Nacional de Conocimiento del Riesgo</h1>
+      <p class="nature-hero-description">
+        La Unidad Nacional para la Gestión del Riesgo de Desastres (UNGRD) y el Programa de las Naciones Unidas
+        para el Desarrollo (PNUD) unen esfuerzos para consolidar la Red Nacional de Conocimiento del Riesgo, en el
+        marco del proyecto «Comunicar, aprender y monitorear el riesgo». La Red articula instituciones de gobierno,
+        academia, industria, sociedad civil y comunidades del Sistema Nacional de Gestión del Riesgo de Desastres
+        para intercambiar saberes y tomar decisiones basadas en evidencia, con énfasis en el conocimiento para el
+        desarrollo territorial, los sistemas de alerta temprana y la comunicación para la movilización comunitaria.
+      </p>
+      <p class="red-hero-credit">Subdirección para el Conocimiento del Riesgo · UNGRD &nbsp;|&nbsp; Programa de las Naciones Unidas para el Desarrollo · PNUD</p>
+      <div class="nature-hero-stats">
+        <div class="stat-item"><span class="stat-num">8</span><span class="stat-label">Laboratorios</span></div>
+        <div class="stat-item"><span class="stat-num">~300</span><span class="stat-label">Participantes</span></div>
+        <div class="stat-item"><span class="stat-num">66</span><span class="stat-label">Municipios</span></div>
+        <div class="stat-item"><span class="stat-num">23</span><span class="stat-label">Ciudades<br>capitales</span></div>
+        <div class="stat-item"><span class="stat-num">24</span><span class="stat-label">Departamentos</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TALLERES REGIONALES -->
+<div id="talleres" class="section-wrapper">
+  <div class="section-header">
+    <h2 class="section-title">Laboratorios territoriales</h2>
+    <div class="section-divider"></div>
+    <p class="section-subtitle">Encuentros de cocreación para recopilar, intercambiar y consolidar información estratégica de distintos sectores y territorios del país. Aportan a la construcción de los componentes de la Red y fomentan el aprendizaje colectivo, el diálogo de saberes y la articulación entre actores.</p>
+  </div>
+
+  <div class="region-tabs" role="tablist" aria-label="Regionales">
+      <button class="region-tab is-active" role="tab" id="tab-andina-centro" aria-controls="panel-andina-centro" aria-selected="true">Regional Andina Centro</button>
+      <button class="region-tab" role="tab" id="tab-caribe-norte" aria-controls="panel-caribe-norte" aria-selected="false">Regional Caribe Norte</button>
+      <button class="region-tab" role="tab" id="tab-orinoquia" aria-controls="panel-orinoquia" aria-selected="false">Regional Orinoquía</button>
+      <button class="region-tab" role="tab" id="tab-andina-sur" aria-controls="panel-andina-sur" aria-selected="false">Regional Andina Sur</button>
+      <button class="region-tab" role="tab" id="tab-amazonas" aria-controls="panel-amazonas" aria-selected="false">Regional Amazonas</button>
+      <button class="region-tab" role="tab" id="tab-pacifico" aria-controls="panel-pacifico" aria-selected="false">Regional Pacífico</button>
+      <button class="region-tab" role="tab" id="tab-caribe-sur" aria-controls="panel-caribe-sur" aria-selected="false">Regional Caribe Sur</button>
+      <button class="region-tab" role="tab" id="tab-andina-norte" aria-controls="panel-andina-norte" aria-selected="false">Regional Andina Norte</button>
+      <button class="region-tab region-tab--agenda" role="tab" id="tab-agenda" aria-controls="panel-agenda" aria-selected="false">Agenda de los laboratorios</button>
+  </div>
+  <div class="region-panels">
+    <div class="region-panel is-active" role="tabpanel" id="panel-andina-centro" aria-labelledby="tab-andina-centro">
+      <div class="photo-carousel">
+        <div class="region-photo">
+          <figure class="photo is-active"><img src="images/talleres/web/andina-centro/01.jpg" alt="Taller regional, foto 1" loading="lazy"></figure>
+          <figure class="photo"><img src="images/talleres/web/andina-centro/02.jpg" alt="Taller regional, foto 2" loading="lazy"></figure>
+          <figure class="photo"><img src="images/talleres/web/andina-centro/03.jpg" alt="Taller regional, foto 3" loading="lazy"></figure>
+          <figure class="photo"><img src="images/talleres/web/andina-centro/04.jpg" alt="Taller regional, foto 4" loading="lazy"></figure>
+          <figure class="photo"><img src="images/talleres/web/andina-centro/05.jpg" alt="Taller regional, foto 5" loading="lazy"></figure>
+          <figure class="photo"><img src="images/talleres/web/andina-centro/06.jpg" alt="Taller regional, foto 6" loading="lazy"></figure>
+          <figure class="photo"><img src="images/talleres/web/andina-centro/07.jpg" alt="Taller regional, foto 7" loading="lazy"></figure>
+          <figure class="photo"><img src="images/talleres/web/andina-centro/08.jpg" alt="Taller regional, foto 8" loading="lazy"></figure>
+        </div>
+        <!-- Fotos: una <figure class="photo"> por foto dentro de .region-photo (la primera con is-active) -->
+      </div>
+      <div class="region-info">
+        <span class="section-label">Laboratorio territorial</span>
+        <h3 class="region-name">Regional Andina Centro</h3>
+        <p class="region-place"><i class="bi bi-geo-alt-fill"></i> Bogotá D.C.</p>
+        <div class="taller-stats">
+          <div><span class="taller-num">41</span><span class="taller-lbl">Asistentes</span></div>
+          <div><span class="taller-num">28</span><span class="taller-lbl">Instituciones</span></div>
+          <div><span class="taller-num">3</span><span class="taller-lbl">Territorios</span></div>
+          <div><span class="taller-num">12</span><span class="taller-lbl">Ciudades y municipios</span></div>
+        </div>
+        <dl class="taller-detalle">
+          <dt>Territorios</dt>
+          <dd>Bogotá D.C. (19 asistentes), Cundinamarca (12) y Boyacá (10).</dd>
+          <dt>Ciudades y municipios</dt>
+          <dd>Bogotá D.C., Cajicá, Chía, Facatativá, Girardot, Madrid, Mosquera, Soacha y Zipaquirá (Cundinamarca); Paipa, Sogamoso y Tunja (Boyacá).</dd>
+          <dt>Tipo de actor</dt>
+          <dd>Academia (14), sociedad civil (9), gobierno departamental (7), gobierno local (6), gobierno nacional (2), institutos (2) y ONG (1).</dd>
+          <dt>Instituciones</dt>
+          <dd>Universidades Sergio Arboleda, Javeriana, de los Andes, Militar Nueva Granada, El Bosque, UNAD, Uniagraria, ESING, Universidad de Cundinamarca y UPTC; UNGRD, Ministerio de Ambiente y Desarrollo Sostenible y Servicio Geológico Colombiano; UAEGRD de la Gobernación de Boyacá, Corpoboyacá y Secretaría de Educación; alcaldías de Chía, Madrid, Soacha y Zipaquirá y Gerencia para la Gestión del Riesgo de Desastres de Sogamoso; Cruz Roja, Defensa Civil, Fundación para la Gestión del Riesgo, Red de Jóvenes para la Reducción del Riesgo de Desastres, Red de Mujeres, Centro de Pensamiento en GdR y Colegio Colombiano de Psicólogos.</dd>
+        </dl>
+      </div>
+    </div>
+    <div class="region-panel" role="tabpanel" id="panel-caribe-norte" aria-labelledby="tab-caribe-norte" hidden>
+      <div class="photo-carousel">
+        <div class="region-photo">
+          <figure class="photo is-active"><img src="images/talleres/web/caribe-norte/01.jpg" alt="Taller regional, foto 1" loading="lazy"></figure>
+          <figure class="photo"><img src="images/talleres/web/caribe-norte/02.jpg" alt="Taller regional, foto 2" loading="lazy"></figure>
+          <figure class="photo"><img src="images/talleres/web/caribe-norte/03.jpg" alt="Taller regional, foto 3" loading="lazy"></figure>
+          <figure class="photo"><img src="images/talleres/web/caribe-norte/04.jpg" alt="Taller regional, foto 4" loading="lazy"></figure>
+          <figure class="photo"><img src="images/talleres/web/caribe-norte/05.jpg" alt="Taller regional, foto 5" loading="lazy"></figure>
+          <figure class="photo"><img src="images/talleres/web/caribe-norte/06.jpg" alt="Taller regional, foto 6" loading="lazy"></figure>
+        </div>
+        <!-- Fotos: una <figure class="photo"> por foto dentro de .region-photo (la primera con is-active) -->
+      </div>
+      <div class="region-info">
+        <span class="section-label">Laboratorio territorial</span>
+        <h3 class="region-name">Regional Caribe Norte</h3>
+        <p class="region-place"><i class="bi bi-geo-alt-fill"></i> Barranquilla</p>
+        <div class="taller-stats">
+          <div><span class="taller-num">41</span><span class="taller-lbl">Asistentes</span></div>
+          <div><span class="taller-num">28</span><span class="taller-lbl">Instituciones</span></div>
+          <div><span class="taller-num">5</span><span class="taller-lbl">Departamentos</span></div>
+          <div><span class="taller-num">6</span><span class="taller-lbl">Ciudades y municipios</span></div>
+        </div>
+        <dl class="taller-detalle">
+          <dt>Departamentos</dt>
+          <dd>Atlántico (23 asistentes), Bolívar (6), Cesar (4), La Guajira (4) y Magdalena (4).</dd>
+          <dt>Ciudades y municipios</dt>
+          <dd>Barranquilla y Soledad (Atlántico), Cartagena (Bolívar), Valledupar (Cesar), Riohacha (La Guajira) y Santa Marta (Magdalena).</dd>
+          <dt>Tipo de actor</dt>
+          <dd>Academia (12), sociedad civil (11), gobierno local (7), gobierno departamental (7), sector privado (3) e institutos (1).</dd>
+          <dt>Instituciones</dt>
+          <dd>Universidades del Norte, de la Costa, Metropolitana, del Magdalena, de Cartagena y de La Guajira, Institución Universitaria Mayor de Cartagena y Fundación Universitaria del Área Andina; Centro de Investigaciones Oceanográficas e Hidrográficas del Caribe (CIOH); Corporación Autónoma Regional del Atlántico y Corpoguajira; gobernaciones de Bolívar, Cesar y La Guajira; alcaldías de Barranquilla, Santa Marta y Valledupar y Barranquilla Verde; Bomberos de Barranquilla y de Valledupar; Cruz Roja Colombiana, Defensa Civil Colombiana, Red de Jóvenes para la Reducción del Riesgo de Desastres, Barranquilla+20, Corporación CLEO, CREACUA y Fundación Social De la Mano Contigo; Grupo SST Caribe. Asistieron además dos personas de empresas privadas y una profesional independiente.</dd>
+        </dl>
+      </div>
+    </div>
+    <div class="region-panel" role="tabpanel" id="panel-orinoquia" aria-labelledby="tab-orinoquia" hidden>
+      <div class="photo-carousel">
+        <div class="region-photo">
+          <figure class="photo is-active"><img src="images/talleres/web/orinoquia/01.jpg" alt="Taller regional, foto 1" loading="lazy"></figure>
+          <figure class="photo"><img src="images/talleres/web/orinoquia/02.jpg" alt="Taller regional, foto 2" loading="lazy"></figure>
+          <figure class="photo"><img src="images/talleres/web/orinoquia/03.jpg" alt="Taller regional, foto 3" loading="lazy"></figure>
+          <figure class="photo"><img src="images/talleres/web/orinoquia/04.jpg" alt="Taller regional, foto 4" loading="lazy"></figure>
+          <figure class="photo"><img src="images/talleres/web/orinoquia/05.jpg" alt="Taller regional, foto 5" loading="lazy"></figure>
+          <figure class="photo"><img src="images/talleres/web/orinoquia/06.jpg" alt="Taller regional, foto 6" loading="lazy"></figure>
+        </div>
+        <!-- Fotos: una <figure class="photo"> por foto dentro de .region-photo (la primera con is-active) -->
+      </div>
+      <div class="region-info">
+        <span class="section-label">Laboratorio territorial</span>
+        <h3 class="region-name">Regional Orinoquía</h3>
+        <p class="region-place"><i class="bi bi-geo-alt-fill"></i> Villavicencio</p>
+        <div class="taller-stats">
+          <div><span class="taller-num">38</span><span class="taller-lbl">Asistentes</span></div>
+          <div><span class="taller-num">26</span><span class="taller-lbl">Instituciones</span></div>
+          <div><span class="taller-num">6</span><span class="taller-lbl">Territorios</span></div>
+          <div><span class="taller-num">9</span><span class="taller-lbl">Ciudades y municipios</span></div>
+        </div>
+        <dl class="taller-detalle">
+          <dt>Territorios</dt>
+          <dd>Meta (24 asistentes), Guaviare (4), Arauca (3), Bogotá D.C. (3), Casanare (2) y Cundinamarca (2).</dd>
+          <dt>Ciudades y municipios</dt>
+          <dd>Villavicencio, Acacías y El Castillo (Meta); San José del Guaviare (Guaviare); Arauca (Arauca); Yopal (Casanare); Guayabetal y Quetame (Cundinamarca); Bogotá D.C.</dd>
+          <dt>Tipo de actor</dt>
+          <dd>Sociedad civil (9), gobierno local (9), gobierno departamental (9), academia (6), gobierno nacional (3) y cooperación internacional (2).</dd>
+          <dt>Instituciones</dt>
+          <dd>Universidad Santo Tomás, UNAD, ESING y SENA; UNGRD, IDEAM y Parques Nacionales Naturales (Dirección Territorial Orinoquía); gobernaciones de Arauca, Casanare, Guaviare y Meta, Corporinoquia y CDA; alcaldías de Villavicencio, Acacías, El Castillo, Guayabetal y Quetame; PNUD; Cruz Roja Colombiana, Defensa Civil, Bomberos de San José del Guaviare, Benposta, Fundación Proyección Eco-Social, Orinoquia Salvaje y JAC Samaria.</dd>
+        </dl>
+      </div>
+    </div>
+    <div class="region-panel" role="tabpanel" id="panel-andina-sur" aria-labelledby="tab-andina-sur" hidden>
+      <div class="photo-carousel">
+        <div class="region-photo">
+          <figure class="photo is-active"><img src="images/talleres/web/andina-sur/01.jpg" alt="Taller regional, foto 1" loading="lazy"></figure>
+          <figure class="photo"><img src="images/talleres/web/andina-sur/02.jpg" alt="Taller regional, foto 2" loading="lazy"></figure>
+          <figure class="photo"><img src="images/talleres/web/andina-sur/03.jpg" alt="Taller regional, foto 3" loading="lazy"></figure>
+          <figure class="photo"><img src="images/talleres/web/andina-sur/04.jpg" alt="Taller regional, foto 4" loading="lazy"></figure>
+          <figure class="photo"><img src="images/talleres/web/andina-sur/05.jpg" alt="Taller regional, foto 5" loading="lazy"></figure>
+          <figure class="photo"><img src="images/talleres/web/andina-sur/06.jpg" alt="Taller regional, foto 6" loading="lazy"></figure>
+        </div>
+        <!-- Fotos: una <figure class="photo"> por foto dentro de .region-photo (la primera con is-active) -->
+      </div>
+      <div class="region-info">
+        <span class="section-label">Laboratorio territorial</span>
+        <h3 class="region-name">Regional Andina Sur</h3>
+        <p class="region-place"><i class="bi bi-geo-alt-fill"></i> Ibagué</p>
+        <div class="taller-stats">
+          <div><span class="taller-num">28</span><span class="taller-lbl">Asistentes</span></div>
+          <div><span class="taller-num">21</span><span class="taller-lbl">Instituciones</span></div>
+          <div><span class="taller-num">6</span><span class="taller-lbl">Territorios</span></div>
+          <div><span class="taller-num">12</span><span class="taller-lbl">Ciudades y municipios</span></div>
+        </div>
+        <dl class="taller-detalle">
+          <dt>Territorios</dt>
+          <dd>Tolima (16 asistentes), Huila (4), Risaralda (3), Caldas (2), Quindío (2) y Bogotá D.C. (1).</dd>
+          <dt>Ciudades y municipios</dt>
+          <dd>Ibagué, Armero Guayabal, Cajamarca, Espinal y Líbano (Tolima); Neiva y Algeciras (Huila); Pereira (Risaralda); Manizales (Caldas); Armenia y Calarcá (Quindío); Bogotá D.C.</dd>
+          <dt>Tipo de actor</dt>
+          <dd>Gobierno local (8), sociedad civil (8), academia (6), gobierno departamental (5) y gobierno nacional (1).</dd>
+          <dt>Instituciones</dt>
+          <dd>Universidad del Quindío, Universidad Nacional de Colombia (sede Manizales), Universidad Tecnológica de Pereira, Universidad Cooperativa de Colombia y Universidad Surcolombiana; UNGRD; gobernaciones de Caldas, Huila, Risaralda y Tolima; alcaldías de Ibagué, Armero Guayabal, Cajamarca, Espinal, Líbano, Algeciras y Calarcá; Cruz Roja Colombiana, Defensa Civil Colombiana, Equipo Scout de Emergencia y Anthocephala.</dd>
+        </dl>
+      </div>
+    </div>
+    <div class="region-panel" role="tabpanel" id="panel-amazonas" aria-labelledby="tab-amazonas" hidden>
+      <div class="photo-carousel">
+        <div class="region-photo">
+          <figure class="photo is-active"><img src="images/talleres/web/amazonas/01.jpg" alt="Taller regional, foto 1" loading="lazy"></figure>
+          <figure class="photo"><img src="images/talleres/web/amazonas/02.jpg" alt="Taller regional, foto 2" loading="lazy"></figure>
+          <figure class="photo"><img src="images/talleres/web/amazonas/03.jpg" alt="Taller regional, foto 3" loading="lazy"></figure>
+          <figure class="photo"><img src="images/talleres/web/amazonas/04.jpg" alt="Taller regional, foto 4" loading="lazy"></figure>
+          <figure class="photo"><img src="images/talleres/web/amazonas/05.jpg" alt="Taller regional, foto 5" loading="lazy"></figure>
+          <figure class="photo"><img src="images/talleres/web/amazonas/06.jpg" alt="Taller regional, foto 6" loading="lazy"></figure>
+        </div>
+        <!-- Fotos: una <figure class="photo"> por foto dentro de .region-photo (la primera con is-active) -->
+      </div>
+      <div class="region-info">
+        <span class="section-label">Laboratorio territorial</span>
+        <h3 class="region-name">Regional Amazonas</h3>
+        <p class="region-place"><i class="bi bi-geo-alt-fill"></i> Leticia</p>
+        <div class="taller-stats">
+          <div><span class="taller-num">26</span><span class="taller-lbl">Asistentes</span></div>
+          <div><span class="taller-num">16</span><span class="taller-lbl">Instituciones</span></div>
+          <div><span class="taller-num">2</span><span class="taller-lbl">Municipios</span></div>
+          <div><span class="taller-num">4</span><span class="taller-lbl">Pueblos indígenas</span></div>
+        </div>
+        <dl class="taller-detalle">
+          <dt>Municipios</dt>
+          <dd>Leticia y Puerto Nariño (Amazonas).</dd>
+          <dt>Pueblos indígenas</dt>
+          <dd>Once asistentes se identificaron como indígenas: tikuna (8), murui (1), inga (1) y cocama (1).</dd>
+          <dt>Tipo de actor</dt>
+          <dd>Sociedad civil (13), gobierno departamental (5), gobierno local (3), gobierno nacional (2), institutos (2) y academia (1).</dd>
+          <dt>Instituciones</dt>
+          <dd>Universidad Nacional de Colombia; Instituto SINCHI; Parques Nacionales Naturales; Gobernación del Amazonas, Corpoamazonia y Alcaldía de Puerto Nariño; Cruz Roja, Defensa Civil y Bomberos Voluntarios de Leticia; AZCAITA, OPIAC, Asociación Airumakuchi, Asociación Tejiendo Saberes, Fundación Natutama, Red de Reservas de la Sociedad Civil y una asociación comunitaria.</dd>
+        </dl>
+      </div>
+    </div>
+    <div class="region-panel" role="tabpanel" id="panel-pacifico" aria-labelledby="tab-pacifico" hidden>
+      <div class="photo-carousel">
+        <div class="region-photo">
+          <figure class="photo is-active"><img src="images/talleres/web/pacifico/01.jpg" alt="Taller regional, foto 1" loading="lazy"></figure>
+          <figure class="photo"><img src="images/talleres/web/pacifico/02.jpg" alt="Taller regional, foto 2" loading="lazy"></figure>
+          <figure class="photo"><img src="images/talleres/web/pacifico/03.jpg" alt="Taller regional, foto 3" loading="lazy"></figure>
+          <figure class="photo"><img src="images/talleres/web/pacifico/04.jpg" alt="Taller regional, foto 4" loading="lazy"></figure>
+          <figure class="photo"><img src="images/talleres/web/pacifico/05.jpg" alt="Taller regional, foto 5" loading="lazy"></figure>
+          <figure class="photo"><img src="images/talleres/web/pacifico/06.jpg" alt="Taller regional, foto 6" loading="lazy"></figure>
+        </div>
+        <!-- Fotos: una <figure class="photo"> por foto dentro de .region-photo (la primera con is-active) -->
+      </div>
+      <div class="region-info">
+        <span class="section-label">Laboratorio territorial</span>
+        <h3 class="region-name">Regional Pacífico</h3>
+        <p class="region-place"><i class="bi bi-geo-alt-fill"></i> Cali</p>
+        <div class="taller-stats">
+          <div><span class="taller-num">42</span><span class="taller-lbl">Asistentes</span></div>
+          <div><span class="taller-num">19</span><span class="taller-lbl">Instituciones</span></div>
+          <div><span class="taller-num">2</span><span class="taller-lbl">Departamentos</span></div>
+          <div><span class="taller-num">9</span><span class="taller-lbl">Ciudades y municipios</span></div>
+        </div>
+        <dl class="taller-detalle">
+          <dt>Departamentos</dt>
+          <dd>Valle del Cauca (31 asistentes) y Cauca (11).</dd>
+          <dt>Ciudades y municipios</dt>
+          <dd>Cali, Buenaventura, Buga, Palmira, Tuluá y Zarzal (Valle del Cauca); Popayán, Piendamó-Tunía y Santander de Quilichao (Cauca).</dd>
+          <dt>Tipo de actor</dt>
+          <dd>Academia (13), sociedad civil (12), gobierno local (9), gobierno departamental (3), institutos (2), cooperación internacional (2) y empresas de servicios públicos (1).</dd>
+          <dt>Instituciones</dt>
+          <dd>Universidad del Valle, Universidad del Cauca, Universidad Nacional de Colombia (sede Palmira), Universidad Santiago de Cali y Uniautónoma del Cauca; Servicio Geológico Colombiano; gobernaciones del Valle del Cauca y del Cauca y CVC; alcaldías de Cali, Palmira, Piendamó-Tunía y Santander de Quilichao; PNUD; Acuavalle; Cruz Roja Colombiana, Asociación de Bomberos del Litoral Pacífico, Bomberos de Tuluá y SATIC. Asistieron además dos profesionales independientes.</dd>
+        </dl>
+      </div>
+    </div>
+    <div class="region-panel" role="tabpanel" id="panel-caribe-sur" aria-labelledby="tab-caribe-sur" hidden>
+      <div class="photo-carousel">
+        <div class="region-photo">
+          <figure class="photo is-active"><img src="images/talleres/web/caribe-sur/01.jpg" alt="Taller regional, foto 1" loading="lazy"></figure>
+          <figure class="photo"><img src="images/talleres/web/caribe-sur/02.jpg" alt="Taller regional, foto 2" loading="lazy"></figure>
+          <figure class="photo"><img src="images/talleres/web/caribe-sur/03.jpg" alt="Taller regional, foto 3" loading="lazy"></figure>
+          <figure class="photo"><img src="images/talleres/web/caribe-sur/04.jpg" alt="Taller regional, foto 4" loading="lazy"></figure>
+          <figure class="photo"><img src="images/talleres/web/caribe-sur/05.jpg" alt="Taller regional, foto 5" loading="lazy"></figure>
+          <figure class="photo"><img src="images/talleres/web/caribe-sur/06.jpg" alt="Taller regional, foto 6" loading="lazy"></figure>
+        </div>
+        <!-- Fotos: una <figure class="photo"> por foto dentro de .region-photo (la primera con is-active) -->
+      </div>
+      <div class="region-info">
+        <span class="section-label">Laboratorio territorial</span>
+        <h3 class="region-name">Regional Caribe Sur</h3>
+        <p class="region-place"><i class="bi bi-geo-alt-fill"></i> Sincelejo</p>
+        <div class="taller-stats">
+          <div><span class="taller-num">31</span><span class="taller-lbl">Asistentes</span></div>
+          <div><span class="taller-num">16</span><span class="taller-lbl">Instituciones</span></div>
+          <div><span class="taller-num">4</span><span class="taller-lbl">Departamentos</span></div>
+          <div><span class="taller-num">8</span><span class="taller-lbl">Ciudades y municipios</span></div>
+        </div>
+        <dl class="taller-detalle">
+          <dt>Departamentos</dt>
+          <dd>Sucre (21 asistentes), Antioquia (4), Córdoba (4) y Bolívar (2).</dd>
+          <dt>Ciudades y municipios</dt>
+          <dd>Sincelejo, Corozal, Coveñas, Ovejas y Santiago de Tolú (Sucre); Montería (Córdoba); Magangué (Bolívar); Arboletes (Antioquia).</dd>
+          <dt>Tipo de actor</dt>
+          <dd>Gobierno departamental (11), sociedad civil (10), gobierno local (7), academia (2) y sector privado (1).</dd>
+          <dt>Instituciones</dt>
+          <dd>Universidad Pontificia Bolivariana y Universidad de Córdoba; gobernaciones de Sucre y Córdoba y Carsucre; alcaldías de Arboletes, Corozal, Coveñas, Magangué, Ovejas y Santiago de Tolú; Comisión Regional de Competitividad e Innovación de Sucre; Cruz Roja Colombiana, Defensa Civil Colombiana, Bomberos de Arboletes y Redmundial.</dd>
+        </dl>
+      </div>
+    </div>
+    <div class="region-panel" role="tabpanel" id="panel-andina-norte" aria-labelledby="tab-andina-norte" hidden>
+      <div class="photo-carousel">
+        <div class="region-photo">
+          <figure class="photo is-active"><img src="images/talleres/web/andina-norte/01.jpg" alt="Taller regional, foto 1" loading="lazy"></figure>
+          <figure class="photo"><img src="images/talleres/web/andina-norte/02.jpg" alt="Taller regional, foto 2" loading="lazy"></figure>
+          <figure class="photo"><img src="images/talleres/web/andina-norte/03.jpg" alt="Taller regional, foto 3" loading="lazy"></figure>
+          <figure class="photo"><img src="images/talleres/web/andina-norte/04.jpg" alt="Taller regional, foto 4" loading="lazy"></figure>
+          <figure class="photo"><img src="images/talleres/web/andina-norte/05.jpg" alt="Taller regional, foto 5" loading="lazy"></figure>
+          <figure class="photo"><img src="images/talleres/web/andina-norte/06.jpg" alt="Taller regional, foto 6" loading="lazy"></figure>
+        </div>
+        <!-- Fotos: una <figure class="photo"> por foto dentro de .region-photo (la primera con is-active) -->
+      </div>
+      <div class="region-info">
+        <span class="section-label">Laboratorio territorial</span>
+        <h3 class="region-name">Regional Andina Norte</h3>
+        <p class="region-place"><i class="bi bi-geo-alt-fill"></i> Bucaramanga</p>
+        <div class="taller-stats">
+          <div><span class="taller-num">30</span><span class="taller-lbl">Asistentes</span></div>
+          <div><span class="taller-num">20</span><span class="taller-lbl">Instituciones</span></div>
+          <div><span class="taller-num">2</span><span class="taller-lbl">Departamentos</span></div>
+          <div><span class="taller-num">10</span><span class="taller-lbl">Ciudades y municipios</span></div>
+        </div>
+        <dl class="taller-detalle">
+          <dt>Departamentos</dt>
+          <dd>Santander (22 asistentes) y Norte de Santander (8).</dd>
+          <dt>Ciudades y municipios</dt>
+          <dd>Bucaramanga, Barrancabermeja, Floridablanca, Piedecuesta, San Gil, San Vicente de Chucurí y Socorro (Santander); Cúcuta, Gramalote y Pamplona (Norte de Santander).</dd>
+          <dt>Tipo de actor</dt>
+          <dd>Academia (10), gobierno local (10), sociedad civil (6), gobierno departamental (1), gobierno nacional (1), sector privado (1) y empresas de servicios públicos (1).</dd>
+          <dt>Instituciones</dt>
+          <dd>Universidad Industrial de Santander, Universidad de Pamplona, Unipaz y Universidad Simón Bolívar; Parques Nacionales Naturales; Corponor; alcaldías de Barrancabermeja, Cúcuta, Floridablanca, Gramalote, Pamplona, Piedecuesta, San Gil y Socorro; Acueducto Metropolitano de Bucaramanga; SAGGES S.A.S.; Cruz Roja Colombiana, Defensa Civil Colombiana, Bomberos de San Vicente de Chucurí y Red de Jóvenes para la Reducción del Riesgo de Desastres. Asistió además un profesional independiente.</dd>
+        </dl>
+      </div>
+    </div>
+    <div class="region-panel region-panel--agenda" role="tabpanel" id="panel-agenda" aria-labelledby="tab-agenda" hidden>
+      <p class="agenda-intro">Todos los laboratorios siguieron la misma agenda de un día, organizada en seis bloques.</p>
+      <div class="agenda-grid">
+        <div class="bloque">
+          <span class="bloque-num">Bloque 1</span>
+          <h4 class="bloque-title">Apertura y encuadre</h4>
+          <ul class="bloque-acts">
+            <li><strong>Registro de participantes</strong><span>Entrega de escarapelas y asignación de grupos por color.</span></li>
+            <li><strong>Bienvenida</strong><span>Palabras de apertura de la UNGRD y el PNUD.</span></li>
+            <li><strong>Presentación de la dinámica y de los asistentes</strong><span>Presentación de los participantes, del canal de trabajo y pregunta de expectativa.</span></li>
+            <li><strong>Panel «El conocimiento en red al servicio de todos: experiencias y aprendizajes»</strong><span>Conversación con actores del territorio sobre experiencias de gestión del conocimiento del riesgo.</span></li>
+            <li><strong>Brújula del conocimiento</strong><span>Ejercicio individual con código QR.</span></li>
+            <li><strong>Diálogo grupal «¿Qué sabemos y qué necesitamos saber?»</strong><span>Matriz de cuatro cuadrantes sobre saberes del territorio, necesidades de aprendizaje, actores fuertes y prioridades territoriales para la Red.</span></li>
+          </ul>
+        </div>
+        <div class="bloque">
+          <span class="bloque-num">Bloque 2</span>
+          <h4 class="bloque-title">Diálogo de saberes 1: conocimiento para el desarrollo territorial</h4>
+          <ul class="bloque-acts">
+            <li><strong>Plenaria</strong><span>Cada grupo presenta los resultados de su matriz.</span></li>
+          </ul>
+        </div>
+        <div class="bloque">
+          <span class="bloque-num">Bloque 3</span>
+          <h4 class="bloque-title">Diálogo de saberes 2: sistemas de alerta temprana</h4>
+          <ul class="bloque-acts">
+            <li><strong>Actividad «El semáforo del SAT»</strong><span>Análisis del monitoreo, la difusión de la alerta, la participación comunitaria, la coordinación institucional y la accesibilidad: qué funciona, qué falla y qué falta. Cada grupo califica su SAT con el semáforo.</span></li>
+            <li><strong>Plenaria</strong><span>Presentación de los resultados por grupo.</span></li>
+          </ul>
+        </div>
+        <div class="bloque">
+          <span class="bloque-num">Bloque 4</span>
+          <h4 class="bloque-title">Diálogo de saberes 3: comunicación para la movilización comunitaria</h4>
+          <ul class="bloque-acts">
+            <li><strong>Actividad «El mensaje»</strong><span>Construcción de mensajes de comunicación del riesgo a partir de casos por territorio.</span></li>
+            <li><strong>Plenaria</strong><span>Presentación de los mensajes por grupo.</span></li>
+          </ul>
+        </div>
+        <div class="bloque">
+          <span class="bloque-num">Bloque 5</span>
+          <h4 class="bloque-title">Diálogo de saberes 4: discurso de ascensor</h4>
+          <ul class="bloque-acts">
+            <li><strong>Discurso de ascensor</strong><span>Cada grupo prepara a su vocero o vocera para presentar, en 20 segundos, una propuesta clara para fortalecer la Red. <a class="bloque-link" href="https://www.youtube.com/watch?v=2b3xG_YjgvI" target="_blank" rel="noopener noreferrer"><i class="bi bi-youtube"></i> Ver video de la actividad</a></span></li>
+          </ul>
+        </div>
+        <div class="bloque">
+          <span class="bloque-num">Bloque 6</span>
+          <h4 class="bloque-title">Articulación, hoja de ruta y compromisos</h4>
+          <ul class="bloque-acts">
+            <li><strong>Actividad «La red del conocimiento: construyendo nuestra red»</strong><span>Cada participante escribe su aporte a la Red y su plazo; en círculo, un rollo de hilo teje la red entre los compromisos.</span></li>
+            <li><strong>Mapa de red</strong><span>Mapeo de actores y relaciones de la Red.</span></li>
+            <li><strong>Cierre: compromisos y próximos pasos</strong><span>Agradecimiento, comentarios sobre la jornada e información sobre los siguientes encuentros.</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+(function () {
+  // Carrusel de diapositivas
+  var slides = document.querySelectorAll('.slide'), dots = document.querySelectorAll('.slide-dot'),
+      n = document.getElementById('slide-n'), cur = 0;
+  function go(i) {
+    cur = (i + slides.length) % slides.length;
+    slides.forEach(function (s, k) { s.classList.toggle('is-active', k === cur); });
+    dots.forEach(function (d, k) { d.classList.toggle('is-active', k === cur); });
+    n.textContent = cur + 1;
+  }
+  document.querySelectorAll('.slide-btn').forEach(function (b) {
+    b.addEventListener('click', function () { go(cur + parseInt(b.dataset.dir, 10)); });
+  });
+  dots.forEach(function (d) { d.addEventListener('click', function () { go(parseInt(d.dataset.i, 10)); }); });
+  var viewer = document.querySelector('.slide-viewer');
+  viewer.tabIndex = 0;
+  viewer.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowRight') go(cur + 1);
+    if (e.key === 'ArrowLeft') go(cur - 1);
+  });
+
+  // Carrusel de fotos en cada regional (se activa solo si hay más de una foto)
+  document.querySelectorAll('.photo-carousel').forEach(function (c) {
+    var photos = c.querySelectorAll('.photo');
+    if (photos.length < 2) return;
+    var cur = 0, bar = document.createElement('div');
+    bar.className = 'photo-controls';
+    bar.innerHTML = '<button class="photo-btn" data-d="-1" aria-label="Foto anterior"><i class="bi bi-chevron-left"></i></button>' +
+      '<span class="photo-count"></span>' +
+      '<button class="photo-btn" data-d="1" aria-label="Foto siguiente"><i class="bi bi-chevron-right"></i></button>';
+    c.appendChild(bar);
+    var count = bar.querySelector('.photo-count');
+    function go(i) {
+      cur = (i + photos.length) % photos.length;
+      photos.forEach(function (p, k) { p.classList.toggle('is-active', k === cur); });
+      count.textContent = (cur + 1) + ' / ' + photos.length;
+    }
+    bar.querySelectorAll('.photo-btn').forEach(function (b) {
+      b.addEventListener('click', function () { go(cur + parseInt(b.dataset.d, 10)); });
+    });
+    go(0);
+  });
+
+  // Pestañas de regionales
+  var tabs = document.querySelectorAll('.region-tab');
+  tabs.forEach(function (t) {
+    t.addEventListener('click', function () {
+      tabs.forEach(function (o) {
+        var on = o === t, p = document.getElementById(o.getAttribute('aria-controls'));
+        o.classList.toggle('is-active', on); o.setAttribute('aria-selected', on);
+        p.classList.toggle('is-active', on); p.hidden = !on;
+      });
+    });
+  });
+})();
+</script>
+```

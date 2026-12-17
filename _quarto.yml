@@ -1,0 +1,46 @@
+lang: es
+
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Red Nacional de Conocimiento del Riesgo | SCR-UNGRD"
+  favicon: images/favicon.png
+  open-graph:
+    title: "Red Nacional de Conocimiento del Riesgo · UNGRD"
+    description: >
+      Espacio que articula gobierno, academia, industria, sociedad civil y comunidades
+      del SNGRD para intercambiar saberes y tomar decisiones basadas en evidencia.
+
+  search:
+    type: textbox
+
+  # Barra de navegación institucional (mismo modelo que Fichas Departamentales y Cuadernos Reproducibles)
+  navbar:
+    logo: images/logo-ungrd-blanco.svg
+    logo-alt: "UNGRD - Unidad Nacional para la Gestión del Riesgo de Desastres"
+    title: "Red Nacional de|Conocimiento del Riesgo"
+    background: "#213362"
+    foreground: "#ffffff"
+    pinned: true
+    left:
+      - text: "Laboratorios territoriales"
+        href: index.qmd#talleres
+    right:
+      - icon: diagram-3-fill
+        href: "https://scr-ungrd.github.io/hub/"
+        aria-label: "HUB SCR — portal de proyectos"
+        target: _blank
+        rel: noopener noreferrer
+
+format:
+  html:
+    theme:
+      light: [cosmo, custom.scss]
+      dark: [darkly, custom.scss]
+    toc: false
+    anchor-sections: false
+    smooth-scroll: true
+    page-layout: full
+    include-after-body: _footer.html

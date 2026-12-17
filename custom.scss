@@ -1,0 +1,763 @@
+/*-- scss:defaults --*/
+
+/*-- scss:rules --*/
+
+/* ============================================================
+   UNGRD · Portal de Fichas Departamentales de Riesgo
+   Paleta: Azul #232A60 | Naranja #E54D23 | Amarillo #FFD101
+   Tipografía institucional: Helvetica (alt. Arial / Calibri) —
+   alineada con el manual de marca UNGRD y con el sitio hermano
+   catalogo-scr (ambos deben leerse como el mismo sistema visual).
+   ============================================================ */
+
+/* ---------- Variables — modo claro ---------- */
+:root {
+  --ungrd-blue:        #232A60;
+  --ungrd-blue-dark:   #1A2050;
+  --ungrd-blue-mid:    #2D3580;
+  --ungrd-blue-light:  #E8ECFF;
+  --ungrd-orange:      #E54D23;
+  --ungrd-orange-dk:   #BF3D1A;
+  --ungrd-yellow:      #FFD101;
+  --ungrd-yellow-dk:   #E0B800;
+  --ungrd-text:        #1C1C2E;
+  --ungrd-muted:       #5C5C7A;
+  --card-bg:           #FFFFFF;
+  --card-border:       rgba(35, 42, 96, 0.10);
+  --card-radius:       10px;
+  --card-shadow:       0 2px 14px rgba(35, 42, 96, 0.09);
+  --card-shadow-hover: 0 10px 32px rgba(35, 42, 96, 0.20);
+  --section-bg-alt:    #F3F4FB;
+  --transition:        0.22s ease;
+}
+
+/* ---------- Variables — modo oscuro ---------- */
+[data-bs-theme="dark"],
+body.quarto-dark {
+  --ungrd-blue:        #4A54A0;
+  --ungrd-blue-dark:   #111530;
+  --ungrd-blue-light:  #1A1F40;
+  --ungrd-orange:      #FF6B40;
+  --ungrd-yellow:      #FFD101;
+  --ungrd-text:        #E8E8F2;
+  --ungrd-muted:       #8888A8;
+  --card-bg:           #1C1C2E;
+  --card-border:       rgba(255, 255, 255, 0.07);
+  --card-shadow:       0 2px 16px rgba(0, 0, 0, 0.40);
+  --card-shadow-hover: 0 10px 36px rgba(0, 0, 0, 0.60);
+  --section-bg-alt:    #14141E;
+}
+
+/* ---------- Base ---------- */
+html, body { overflow-x: hidden !important; width: 100%; }
+
+body {
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--ungrd-text);
+  transition: background-color 0.30s ease, color 0.30s ease;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+p, li, td, th {
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+/* ---------- Layout global (overrides Quarto) ---------- */
+#quarto-content,
+#quarto-document-content,
+.quarto-container.page-full,
+main.content {
+  padding-left:  0 !important;
+  padding-right: 0 !important;
+  max-width:     none !important;
+  overflow-x:    hidden !important;
+}
+
+#title-block-header { display: none !important; }
+
+/* ============================================================
+   NAVBAR
+   ------------------------------------------------------------
+   Panel translúcido + blur, igual patrón que catalogo-scr y HUB
+   SCR: el logo UNGRD (wordmark navy sobre transparente, sin
+   versión invertida) exige un fondo claro fijo — no oscurecer
+   la barra en modo oscuro, eso es lo que hacía el logo ilegible
+   antes. Ver catalogo-scr/CLAUDE.md para el detalle completo.
+   ============================================================ */
+.navbar {
+  background-color: rgba(255, 255, 255, 0.85) !important;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--card-border);
+  box-shadow: none;
+  padding: 0.5rem 1.5rem;
+  transition: background-color var(--transition), border-color var(--transition);
+}
+
+/* Igual que en modo claro: el logo (wordmark navy fijo, sin
+   versión invertida) necesita fondo claro también en modo
+   oscuro del sitio — solo un tono levemente distinto para no
+   parecer un descuido. */
+body.quarto-dark .navbar {
+  background-color: rgba(241, 243, 250, 0.92) !important;
+  border-bottom-color: rgba(35, 42, 96, 0.16);
+}
+
+.navbar-brand img { height: 40px; width: auto; }
+
+.navbar .nav-link {
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: #232A60 !important;
+  padding: 0.35rem 0.9rem !important;
+  border-radius: 4px;
+  position: relative;
+  transition: color var(--transition);
+  background: transparent !important;
+}
+
+.navbar .nav-link:not(:has(.bi-house-fill))::after {
+  content: '';
+  position: absolute;
+  bottom: 2px;
+  left: 0.9rem;
+  right: 0.9rem;
+  height: 2px;
+  background: #E54D23;
+  border-radius: 1px;
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 0.25s ease;
+}
+
+.navbar .nav-link:not(:has(.bi-house-fill)):hover::after,
+.navbar .nav-link:not(:has(.bi-house-fill)).active::after {
+  transform: scaleX(1);
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+  color: #BF3D1A !important;
+  background: transparent !important;
+}
+
+.navbar .nav-link .bi-house-fill {
+  color: #232A60 !important;
+  font-size: 1.1rem;
+  vertical-align: -0.1em;
+  transition: color var(--transition);
+}
+
+.navbar .nav-link:hover .bi-house-fill {
+  color: #BF3D1A !important;
+}
+
+.navbar .nav-link:has(.bi-house-fill) .menu-text {
+  display: none !important;
+}
+
+/* ---------- Toggle Sol / Luna ---------- */
+.quarto-color-scheme-toggle {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 36px !important;
+  height: 36px !important;
+  border-radius: 50% !important;
+  border: 1.5px solid var(--card-border) !important;
+  background: rgba(35, 42, 96, 0.04) !important;
+  cursor: pointer !important;
+  transition: border-color var(--transition), background var(--transition), transform var(--transition) !important;
+  margin-left: 6px !important;
+}
+
+.quarto-color-scheme-toggle:hover {
+  background: rgba(35, 42, 96, 0.10) !important;
+  border-color: #E54D23 !important;
+  transform: rotate(20deg) scale(1.08) !important;
+}
+
+.quarto-color-scheme-toggle:not(.alternate) .bi::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgba(35,42,96,0.75)" viewBox="0 0 16 16"><path d="M6 .278a.768.768 0 0 1 .08.858 7.208 7.208 0 0 0-.878 3.46c0 4.021 3.278 7.277 7.318 7.277.527 0 1.04-.055 1.533-.16a.787.787 0 0 1 .81.316.733.733 0 0 1-.031.893A8.349 8.349 0 0 1 8.344 16C3.734 16 0 12.286 0 7.71 0 4.266 2.114 1.312 5.124.06A.752.752 0 0 1 6 .278z"/></svg>') !important;
+}
+
+.quarto-color-scheme-toggle.alternate .bi::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgba(191,61,26,1)" viewBox="0 0 16 16"><path d="M8 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM8 0a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 0zm0 13a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 13zm8-5a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2a.5.5 0 0 1 .5.5zM3 8a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2A.5.5 0 0 1 3 8zm10.657-5.657a.5.5 0 0 1 0 .707l-1.414 1.415a.5.5 0 1 1-.707-.707l1.414-1.414a.5.5 0 0 1 .707 0zm-9.193 9.193a.5.5 0 0 1 0 .707L3.05 13.657a.5.5 0 0 1-.707-.707l1.414-1.414a.5.5 0 0 1 .707 0zm9.193 2.121a.5.5 0 0 1-.707 0l-1.414-1.414a.5.5 0 0 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .707zM4.464 4.465a.5.5 0 0 1-.707 0L2.343 3.05a.5.5 0 1 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .707z"/></svg>') !important;
+}
+
+/* ============================================================
+   HERO SECTION
+   ------------------------------------------------------------
+   Mismo patrón que catalogo-scr: fondo claro contenido (no
+   full-bleed), badge + título + descripción + stats, portada a
+   la derecha. Sin degradado oscuro ni botón CTA propio — se
+   prioriza consistencia entre sitios hermanos sobre el efecto
+   dramático que tenía la versión anterior.
+   ============================================================ */
+.nature-hero-section {
+  padding: 64px 20px 48px;
+  background: linear-gradient(135deg, #101435 0%, #1A2050 38%, #232A60 72%, #2D3580 100%);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Textura de fondo (íconos de amenazas) recuperada de la versión
+   anterior del hero oscuro — se había perdido al reescribir esta
+   sección para el patrón de catalogo-scr. */
+.nature-hero-section::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: url('images/hero-pattern.png') center / cover no-repeat;
+  opacity: 0.04;
+  pointer-events: none;
+}
+
+.nature-hero-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.nature-hero-content {
+  max-width: 620px;
+}
+
+.nature-hero-title {
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-size: clamp(2rem, 4vw, 2.9rem);
+  font-weight: 700;
+  line-height: 1.15;
+  color: #FFFFFF;
+  margin-bottom: 24px;
+}
+
+.nature-hero-description {
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.78);
+  margin-bottom: 40px;
+}
+
+.nature-hero-stats {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+  padding-top: 24px;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.stat-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.stat-num {
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-size: 2.5rem;
+  font-weight: 700;
+  line-height: 1;
+  color: #FF8A65;
+  margin-bottom: 8px;
+}
+
+.stat-label {
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: rgba(255, 255, 255, 0.70);
+}
+
+.nature-hero-visual {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  height: auto;
+  padding: 20px 0;
+}
+
+.cover-catalogo-item {
+  width: 260px;
+  max-width: 80%;
+  border-radius: 6px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.20);
+  border: 2px solid transparent;
+  background: white;
+  display: block;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+body.quarto-dark .cover-catalogo-item {
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+  background: #18181F;
+}
+
+.cover-catalogo-item:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 26px 60px rgba(0, 0, 0, 0.26);
+}
+
+/* ============================================================
+   SECCIÓN — DEPARTAMENTOS
+   ============================================================ */
+.section-wrapper {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 56px 32px 80px;
+}
+
+.section-header { margin-bottom: 42px; }
+
+.section-label {
+  display: block;
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ungrd-orange-dk);
+  margin-bottom: 10px;
+}
+
+.section-title {
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 0 0 10px;
+  line-height: 1.2;
+  color: var(--ungrd-text);
+}
+
+.section-subtitle {
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-size: 0.97rem;
+  color: var(--ungrd-muted);
+  margin: 0;
+}
+
+.section-divider {
+  width: 60px;
+  height: 3px;
+  background: var(--ungrd-orange);
+  border-radius: 2px;
+  margin-top: 20px;
+}
+
+/* ============================================================
+   GRILLA DE DEPARTAMENTOS
+   ============================================================ */
+.dept-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 28px;
+}
+
+.dept-card {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: var(--card-radius);
+  box-shadow: var(--card-shadow);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  transition: transform var(--transition), box-shadow var(--transition);
+  position: relative;
+}
+
+.dept-card__cover {
+  width: 100%;
+  aspect-ratio: 0.648;
+  overflow: hidden;
+  background: var(--section-bg-alt);
+  border-bottom: 1px solid var(--card-border);
+  flex-shrink: 0;
+}
+
+.dept-card__cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.dept-card:hover .dept-card__cover img {
+  transform: scale(1.045);
+}
+
+.dept-card__body {
+  padding: 18px 20px 6px;
+  flex: 1;
+}
+
+.dept-card__name {
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-size: 1.02rem;
+  font-weight: 700;
+  margin: 0 0 6px;
+  line-height: 1.3;
+  color: var(--ungrd-text);
+}
+
+.dept-card__desc {
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-size: 0.85rem;
+  color: var(--ungrd-muted);
+  line-height: 1.5;
+  margin: 0;
+}
+
+.dept-card__footer {
+  padding: 12px 20px 20px;
+}
+
+/* ---------- ACTIVO ---------- */
+.dept-card--active::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+  background: var(--ungrd-orange);
+  z-index: 1;
+}
+
+.dept-card--active:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--card-shadow-hover);
+}
+
+.btn-dept-active {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  background: var(--ungrd-blue);
+  color: #FFFFFF !important;
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-weight: 700;
+  font-size: 0.85rem;
+  text-decoration: none !important;
+  padding: 10px 16px;
+  border-radius: 6px;
+  transition: background var(--transition), transform var(--transition);
+  width: 100%;
+}
+
+.btn-dept-active:hover {
+  background: var(--ungrd-orange);
+  transform: translateX(2px);
+}
+
+/* ============================================================
+   FOOTER
+   ============================================================ */
+.nav-footer {
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-size: 0.82rem;
+}
+
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
+@media (max-width: 992px) {
+  .nature-hero-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 40px;
+  }
+
+  .nature-hero-badge {
+    margin: 0 auto 20px;
+  }
+
+  .nature-hero-stats {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .nature-hero-section,
+  .section-wrapper {
+    padding: 56px 16px;
+  }
+
+  .nature-hero-title {
+    font-size: 2.1rem;
+  }
+
+  .stat-num {
+    font-size: 2rem;
+  }
+}
+
+/* ============================================================
+   PIE DE PÁGINA HOMOGÉNEO SCR (modelo: Cuadernos Reproducibles)
+   Azul #213362 y amarillo #ffcd00 del Manual de Identidad Visual UNGRD 2024
+   ============================================================ */
+#scr-footer { background: #213362; color: #fff; border-top: 4px solid #ffcd00; margin-top: 3rem; }
+/* Quarto inserta el pie dentro de la grilla #quarto-content: se extiende a todo el ancho */
+#quarto-content > #scr-footer { grid-column: 1 / -1; width: 100%; }
+#scr-footer .scr-footer__grid { max-width: 1200px; margin: 0 auto; padding: 2.5rem 1.5rem 2rem; display: grid; grid-template-columns: 2fr 1fr; gap: 2rem; }
+#scr-footer p { margin: 0; color: rgba(255,255,255,.85); font-size: .95rem; line-height: 1.6; }
+#scr-footer .scr-footer__title { font-size: 1.2rem; font-weight: 700; color: #fff; margin: 0 0 .6rem; line-height: 1.3; }
+#scr-footer .scr-footer__head { font-size: .8rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: #ffcd00; margin: 0 0 .75rem; }
+#scr-footer ul { list-style: none; margin: 0; padding: 0; }
+#scr-footer li { margin: 0 0 .45rem; }
+#scr-footer a { color: #fff; text-decoration: underline; text-decoration-color: rgba(255,255,255,.4); text-underline-offset: 3px; }
+#scr-footer a:hover, #scr-footer a:focus-visible { color: #ffcd00; text-decoration-color: #ffcd00; }
+#scr-footer .scr-footer__notice { border-top: 1px solid rgba(255,255,255,.15); text-align: center; padding: 1.25rem 1rem; }
+#scr-footer .scr-footer__notice p { font-size: .85rem; color: rgba(255,255,255,.6); }
+@media (max-width: 768px) { #scr-footer .scr-footer__grid { grid-template-columns: 1fr; gap: 1.5rem; } }
+
+/* Página "Acerca de": muestra el título que el resto del sitio oculta */
+body.scr-about #title-block-header { display: block !important; margin-top: 2rem; }
+
+/* ============================================================
+   BARRA DE NAVEGACIÓN INSTITUCIONAL (modelo: Cuadernos Reproducibles)
+   Reemplaza al panel claro translúcido de la sección NAVBAR de arriba:
+   ya existe una firma UNGRD en blanco (images/logo-ungrd-blanco.svg),
+   así que la barra puede ir en el azul #213362 del Manual de Identidad
+   Visual UNGRD 2024, con franja amarilla #ffcd00, en ambos modos.
+   Orden: firma UNGRD | nombre del proyecto · secciones · íconos · buscador · tema
+   ============================================================ */
+.navbar, body.quarto-dark .navbar {
+  background-color: #213362 !important;
+  backdrop-filter: none !important; -webkit-backdrop-filter: none !important;
+  border-bottom: 0 !important;
+  box-shadow: inset 0 -4px 0 #ffcd00 !important;
+  padding: .45rem 1.5rem calc(.45rem + 4px) !important;
+}
+.navbar .navbar-brand-container { display: flex; align-items: center; margin-left: 0 !important; margin-right: 2.5rem !important; }
+.navbar .navbar-brand { margin-right: 0; padding: 0; }
+.navbar .navbar-brand-logo img.navbar-logo { height: 42px !important; max-height: none !important; width: auto; }
+.navbar .navbar-brand:not(.navbar-brand-logo) { border-left: 2px solid #fff; margin-left: .9rem; padding: .1rem 0 .1rem .9rem; }
+.navbar .navbar-title {
+  display: block; color: #fff !important; white-space: nowrap;
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: .95rem; font-weight: 400; line-height: 1.25;
+}
+.navbar .navbar-title .scr-title-2 { display: inline-block; font-weight: 700; border-bottom: 2px solid #fff; padding-bottom: 1px; }
+/* Enlaces e íconos en blanco; amarillo al pasar el cursor y en la página activa */
+.navbar .nav-link, .navbar .nav-link .bi, .navbar .quarto-color-scheme-toggle, .navbar .quarto-color-scheme-toggle .bi { color: #fff !important; }
+.navbar .nav-link:hover, .navbar .nav-link.active, .navbar .nav-link:hover .bi,
+.navbar .quarto-color-scheme-toggle:hover, .navbar .quarto-color-scheme-toggle:hover .bi { color: #ffcd00 !important; }
+.navbar .nav-link::after { background: #ffcd00 !important; }
+.navbar .nav-item.compact .nav-link { padding: .35rem .55rem !important; }
+.navbar .nav-item.compact .nav-link::after { display: none; }
+.navbar .navbar-toggler { border-color: rgba(255,255,255,.5); }
+.navbar .navbar-toggler-icon { filter: brightness(0) invert(1); }
+/* Buscador translúcido antes del botón de tema (extremo derecho) */
+.navbar .navbar-brand-container { order: 0 !important; }
+.navbar .navbar-collapse { order: 10 !important; }
+.navbar #quarto-search { order: 19 !important; margin-left: .5rem !important; }
+.navbar .quarto-navbar-tools { order: 20 !important; }
+/* Botón de tema: contorno blanco, sin relleno, ícono en blanco */
+.navbar .quarto-color-scheme-toggle { background: transparent !important; border: 1.5px solid rgba(255,255,255,.6) !important; margin-left: .6rem !important; }
+.navbar .quarto-color-scheme-toggle:hover { border-color: #ffcd00 !important; background: rgba(255,255,255,.08) !important; }
+.navbar .quarto-color-scheme-toggle .bi::before { filter: brightness(0) invert(1); }
+.navbar .aa-DetachedSearchButton, .navbar .aa-Autocomplete .aa-Form { background: rgba(255,255,255,.10) !important; border: 1px solid rgba(255,255,255,.35) !important; color: #fff !important; }
+.navbar .aa-DetachedSearchButtonIcon, .navbar .aa-DetachedSearchButton svg, .navbar .aa-SubmitIcon { color: #fff !important; fill: #fff !important; }
+@media (max-width: 991.98px) {
+  /* Celular: ☰ · firma | nombre · buscador · tema en una fila; el menú se despliega debajo */
+  .navbar { padding-left: .75rem !important; padding-right: .75rem !important; }
+  .navbar .navbar-container { flex-wrap: wrap; }
+  .navbar .navbar-toggler { order: -1 !important; margin-right: .5rem; padding: .2rem .4rem; }
+  .navbar .navbar-brand-container { margin: 0 !important; flex: 0 1 auto; }
+  .navbar #quarto-search { order: 1 !important; margin-left: auto !important; }
+  .navbar .quarto-navbar-tools { order: 2 !important; margin-left: 0 !important; }
+  .navbar .navbar-collapse { order: 30 !important; flex-basis: 100%; background: #213362; }
+  .navbar .navbar-title { font-size: .72rem; }
+  .navbar .navbar-brand-logo img.navbar-logo { height: 28px !important; }
+  .navbar .navbar-brand:not(.navbar-brand-logo) { margin-left: .5rem; padding-left: .5rem; }
+}
+
+/* Altura unificada con Cuadernos Reproducibles: 64 px en escritorio y 60 px en celular (< 640 px),
+   franja amarilla de 4 px incluida. El menú desplegado en celular puede crecer por debajo. */
+.navbar, body.quarto-dark .navbar { padding-top: 0 !important; padding-bottom: 4px !important; min-height: 64px; }
+.navbar .navbar-container { min-height: 60px; }
+@media (max-width: 640px) {
+  .navbar, body.quarto-dark .navbar { min-height: 60px; }
+  .navbar .navbar-container { min-height: 56px; }
+}
+
+/* Campo de búsqueda (type: textbox), translúcido como en Cuadernos y el HUB */
+.navbar #quarto-search .aa-Form { background: rgba(255,255,255,.10) !important; border: 1px solid rgba(255,255,255,.35) !important; border-radius: 8px !important; height: 40px; }
+.navbar #quarto-search .aa-Form:focus-within { border-color: #ffcd00 !important; box-shadow: none !important; }
+.navbar #quarto-search .aa-Input { color: #fff !important; }
+.navbar #quarto-search .aa-Input::placeholder { color: rgba(255,255,255,.8) !important; }
+.navbar #quarto-search .aa-SubmitIcon, .navbar #quarto-search .aa-ClearIcon { color: #fff !important; fill: #fff !important; }
+@media (min-width: 992px) { .navbar #quarto-search { width: 250px; } .navbar #quarto-search .aa-Autocomplete, .navbar #quarto-search .aa-Form { width: 100% !important; max-width: none !important; } }
+/* Pantallas medianas: buscador más angosto y enlaces sin salto de línea, para no superar 64 px */
+@media (min-width: 992px) and (max-width: 1299.98px) { .navbar #quarto-search { width: 170px; } }
+.navbar .nav-link .menu-text { white-space: nowrap; }
+
+/* ============================================================
+   TEXTO DE LA BARRA AL ESTILO COPERNICUS MARINE (help.marine.copernicus.eu)
+   Medido en su barra: blanco al 78 % (rgba(255,255,255,.78)) y peso 400.
+   Se aplica a enlaces, íconos, buscador y botón de tema; el logo y el nombre
+   del proyecto siguen en blanco pleno. Al pasar el cursor y en la página
+   activa, amarillo #ffcd00.
+   ============================================================ */
+.navbar .nav-link, .navbar .nav-link .bi, .navbar .quarto-color-scheme-toggle { color: rgba(255,255,255,.78) !important; font-weight: 400 !important; }
+.navbar .nav-link:hover, .navbar .nav-link.active, .navbar .nav-link:hover .bi { color: #ffcd00 !important; }
+.navbar .quarto-color-scheme-toggle { border-color: rgba(255,255,255,.45) !important; }
+.navbar .quarto-color-scheme-toggle .bi::before { opacity: .78; }
+.navbar .quarto-color-scheme-toggle:hover .bi::before { opacity: 1; }
+.navbar #quarto-search .aa-Form { border-color: rgba(255,255,255,.3) !important; }
+.navbar #quarto-search .aa-Input, .navbar #quarto-search .aa-Input::placeholder { color: rgba(255,255,255,.78) !important; font-weight: 400; }
+.navbar #quarto-search .aa-SubmitIcon { color: rgba(255,255,255,.78) !important; fill: rgba(255,255,255,.78) !important; }
+.navbar .navbar-toggler { border-color: rgba(255,255,255,.4); }
+.navbar .navbar-toggler-icon { opacity: .78; }
+
+/* ============================================================
+   RED DE CONOCIMIENTO — hero con diapositivas a la izquierda
+   ============================================================ */
+.nature-hero-container.red-hero {
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 48px;
+}
+.red-hero .nature-hero-visual { padding: 0; }
+
+.slide-viewer { width: 100%; outline: none; }
+.slide-stage {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+}
+.slide { position: absolute; inset: 0; margin: 0; opacity: 0; transition: opacity .35s ease; }
+.slide.is-active { opacity: 1; }
+.slide img { width: 100%; height: 100%; object-fit: contain; display: block; }
+
+.slide-controls { display: flex; align-items: center; gap: 12px; margin-top: 14px; }
+.slide-btn {
+  width: 36px; height: 36px; border-radius: 50%;
+  border: 1.5px solid rgba(255,255,255,.55); background: transparent; color: #fff;
+  display: inline-flex; align-items: center; justify-content: center;
+  transition: border-color var(--transition), background var(--transition);
+}
+.slide-btn:hover { border-color: #ffcd00; background: rgba(255,255,255,.08); }
+.slide-dots { display: flex; gap: 6px; flex: 1; justify-content: center; flex-wrap: wrap; }
+.slide-dot { width: 9px; height: 9px; border-radius: 50%; border: 0; padding: 0; background: rgba(255,255,255,.35); }
+.slide-dot.is-active { background: #ffcd00; }
+.slide-count { color: rgba(255,255,255,.7); font-size: .85rem; min-width: 44px; text-align: center; }
+
+.red-hero-credit {
+  font-size: .85rem; color: rgba(255,255,255,.6); margin: -24px 0 32px; line-height: 1.5;
+}
+
+/* ---------- Pestañas por regional ---------- */
+.region-tabs {
+  display: flex; flex-wrap: wrap; gap: 4px;
+  border-bottom: 2px solid var(--card-border);
+  margin-bottom: 28px;
+}
+.region-tab {
+  background: transparent; border: 0; border-bottom: 3px solid transparent;
+  margin-bottom: -2px; padding: 10px 16px;
+  font-weight: 600; font-size: .92rem; color: var(--ungrd-muted);
+  transition: color var(--transition), border-color var(--transition);
+}
+.region-tab:hover { color: var(--ungrd-text); }
+.region-tab.is-active { color: var(--ungrd-text); border-bottom-color: var(--ungrd-orange); }
+
+.region-panel { display: none; grid-template-columns: 1.3fr 1fr; gap: 40px; align-items: start; }
+.region-panel.is-active { display: grid; }
+.region-photo {
+  aspect-ratio: 16 / 9; border-radius: var(--card-radius); overflow: hidden;
+  box-shadow: var(--card-shadow); background: var(--section-bg-alt);
+}
+.region-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.region-photo--empty {
+  display: flex; align-items: center; justify-content: center;
+  border: 2px dashed var(--card-border); box-shadow: none; color: var(--ungrd-muted);
+}
+.region-name { font-size: 1.6rem; font-weight: 700; margin: 0 0 8px; color: var(--ungrd-text); }
+.region-place { color: var(--ungrd-muted); font-weight: 600; margin-bottom: 16px; }
+.region-place .bi { color: var(--ungrd-orange); }
+.region-text { color: var(--ungrd-text); }
+
+@media (max-width: 992px) {
+  .nature-hero-container.red-hero { grid-template-columns: 1fr; }
+  .region-panel.is-active { grid-template-columns: 1fr; }
+}
+
+.section-wrapper .section-title { border-bottom: 0 !important; padding-bottom: 0; }
+
+/* Presentación incrustada desde Google Drive (reemplaza el carrusel de imágenes) */
+.slide-stage--embed { aspect-ratio: 16 / 10; background: #1a1a1a; }
+.slide-stage--embed iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.slide-open { display: inline-flex; gap: 6px; margin-top: 12px; font-size: .85rem; color: rgba(255,255,255,.75) !important; text-decoration: none; }
+.slide-open:hover { color: #ffcd00 !important; }
+
+/* Carrusel de fotos por regional */
+.region-photo { position: relative; }
+.region-photo .photo { position: absolute; inset: 0; margin: 0; opacity: 0; transition: opacity .35s ease; }
+.region-photo .photo.is-active { opacity: 1; }
+.region-photo .photo figcaption {
+  position: absolute; left: 0; right: 0; bottom: 0; padding: 8px 12px;
+  background: linear-gradient(transparent, rgba(0,0,0,.65)); color: #fff; font-size: .82rem;
+}
+.photo-controls { display: flex; align-items: center; justify-content: center; gap: 14px; margin-top: 12px; }
+.photo-btn {
+  width: 34px; height: 34px; border-radius: 50%; border: 1.5px solid var(--card-border);
+  background: var(--card-bg); color: var(--ungrd-text);
+  display: inline-flex; align-items: center; justify-content: center;
+}
+.photo-btn:hover { border-color: var(--ungrd-orange); color: var(--ungrd-orange); }
+.photo-count { font-size: .85rem; color: var(--ungrd-muted); min-width: 44px; text-align: center; }
+
+/* Fotos completas, sin recorte (las que no son 16:9 quedan con franjas laterales) */
+.region-photo .photo img { object-fit: contain; background: #1a1d2e; }
+
+/* Cifras de cada taller */
+.taller-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 8px 0 20px; }
+.taller-stats > div { background: var(--section-bg-alt); border-radius: 8px; padding: 12px 10px; text-align: center; }
+.taller-num { display: block; font-size: 1.7rem; font-weight: 700; line-height: 1; color: var(--ungrd-orange); }
+.taller-lbl { display: block; margin-top: 6px; font-size: .72rem; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; color: var(--ungrd-muted); }
+.taller-detalle { font-size: .9rem; margin: 0; }
+.taller-detalle dt { font-weight: 700; color: var(--ungrd-text); margin-top: 10px; }
+.taller-detalle dd { margin: 2px 0 0; color: var(--ungrd-muted); line-height: 1.5; }
+@media (max-width: 576px) { .taller-stats { grid-template-columns: repeat(2, 1fr); } }
+
+/* Cifras del hero en una sola fila */
+.red-hero .nature-hero-stats { display: grid; grid-template-columns: repeat(5, auto); justify-content: space-between; gap: 20px; }
+.red-hero .nature-hero-stats .stat-num { font-size: 2.1rem; }
+.red-hero .nature-hero-stats .stat-label { font-size: .68rem; line-height: 1.3; }
+@media (max-width: 576px) { .red-hero .nature-hero-stats { grid-template-columns: repeat(3, auto); } }
+
+/* Pestaña «Agenda de los laboratorios» */
+.section-header .section-subtitle { margin-top: 16px; max-width: 820px; line-height: 1.6; }
+.region-tab--agenda { margin-left: auto; color: var(--ungrd-orange-dk); }
+.region-panel--agenda.is-active { display: block; }
+.agenda-intro { color: var(--ungrd-muted); margin-bottom: 20px; }
+.agenda-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 20px; }
+.bloque { background: var(--card-bg); border: 1px solid var(--card-border); border-top: 3px solid var(--ungrd-orange); border-radius: var(--card-radius); box-shadow: var(--card-shadow); padding: 18px 20px; }
+.bloque-num { font-size: .75rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--ungrd-orange-dk); }
+.bloque-title { font-size: 1.05rem; font-weight: 700; margin: 6px 0 12px; color: var(--ungrd-text); line-height: 1.3; }
+.bloque-acts { list-style: none; padding: 0; margin: 0; }
+.bloque-acts li { padding: 8px 0; border-top: 1px solid var(--card-border); font-size: .88rem; }
+.bloque-acts li strong { display: block; color: var(--ungrd-text); }
+.bloque-acts li span { color: var(--ungrd-muted); line-height: 1.5; }
+.bloque-link { display: inline-flex; gap: 5px; align-items: center; margin-top: 6px; font-weight: 600; color: var(--ungrd-orange-dk) !important; text-decoration: none; }
+.bloque-link:hover { text-decoration: underline; }

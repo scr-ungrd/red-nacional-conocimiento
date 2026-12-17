@@ -1,0 +1,10 @@
+/.quarto/
+/_site/
+*~
+.DS_Store
+
+**/*.quarto_ipynb
+
+# Originales de las fotos (pesados): solo se publican las versiones web
+/images/talleres/*
+!/images/talleres/web/
