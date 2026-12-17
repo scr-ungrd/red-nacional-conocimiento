@@ -199,6 +199,7 @@ toc: false
           <figure class="photo"><img src="images/talleres/web/andina-sur/04.jpg" alt="Taller regional, foto 4" loading="lazy"></figure>
           <figure class="photo"><img src="images/talleres/web/andina-sur/05.jpg" alt="Taller regional, foto 5" loading="lazy"></figure>
           <figure class="photo"><img src="images/talleres/web/andina-sur/06.jpg" alt="Taller regional, foto 6" loading="lazy"></figure>
+          <figure class="photo"><img src="images/talleres/web/andina-sur/07.jpg" alt="Taller regional, foto 7" loading="lazy"></figure>
         </div>
         <!-- Fotos: una <figure class="photo"> por foto dentro de .region-photo (la primera con is-active) -->
       </div>
@@ -267,6 +268,7 @@ toc: false
           <figure class="photo"><img src="images/talleres/web/pacifico/04.jpg" alt="Taller regional, foto 4" loading="lazy"></figure>
           <figure class="photo"><img src="images/talleres/web/pacifico/05.jpg" alt="Taller regional, foto 5" loading="lazy"></figure>
           <figure class="photo"><img src="images/talleres/web/pacifico/06.jpg" alt="Taller regional, foto 6" loading="lazy"></figure>
+          <figure class="photo"><img src="images/talleres/web/pacifico/07.jpg" alt="Taller regional, foto 7" loading="lazy"></figure>
         </div>
         <!-- Fotos: una <figure class="photo"> por foto dentro de .region-photo (la primera con is-active) -->
       </div>
