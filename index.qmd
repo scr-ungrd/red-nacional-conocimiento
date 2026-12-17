@@ -59,7 +59,8 @@ toc: false
         <div class="stat-item"><span class="stat-num">8</span><span class="stat-label">Laboratorios</span></div>
         <div class="stat-item"><span class="stat-num">~300</span><span class="stat-label">Participantes</span></div>
         <div class="stat-item"><span class="stat-num">66</span><span class="stat-label">Municipios</span></div>
-        <div class="stat-item"><span class="stat-num">24</span><span class="stat-label">Departamentos<br>y sus capitales</span></div>
+        <div class="stat-item"><span class="stat-num">23</span><span class="stat-label">Ciudades<br>capitales</span></div>
+        <div class="stat-item"><span class="stat-num">24</span><span class="stat-label">Departamentos</span></div>
       </div>
     </div>
   </div>
@@ -106,11 +107,11 @@ toc: false
         <div class="taller-stats">
           <div><span class="taller-num">41</span><span class="taller-lbl">Asistentes</span></div>
           <div><span class="taller-num">28</span><span class="taller-lbl">Instituciones</span></div>
-          <div><span class="taller-num">3</span><span class="taller-lbl">Territorios</span></div>
+          <div><span class="taller-num">3</span><span class="taller-lbl">Departamentos</span></div>
           <div><span class="taller-num">12</span><span class="taller-lbl">Ciudades y municipios</span></div>
         </div>
         <dl class="taller-detalle">
-          <dt>Territorios</dt>
+          <dt>Departamentos</dt>
           <dd>Bogotá D.C. (19 asistentes), Cundinamarca (12) y Boyacá (10).</dd>
           <dt>Ciudades y municipios</dt>
           <dd>Bogotá D.C., Cajicá, Chía, Facatativá, Girardot, Madrid, Mosquera, Soacha y Zipaquirá (Cundinamarca); Paipa, Sogamoso y Tunja (Boyacá).</dd>
@@ -174,11 +175,11 @@ toc: false
         <div class="taller-stats">
           <div><span class="taller-num">38</span><span class="taller-lbl">Asistentes</span></div>
           <div><span class="taller-num">26</span><span class="taller-lbl">Instituciones</span></div>
-          <div><span class="taller-num">6</span><span class="taller-lbl">Territorios</span></div>
+          <div><span class="taller-num">6</span><span class="taller-lbl">Departamentos</span></div>
           <div><span class="taller-num">9</span><span class="taller-lbl">Ciudades y municipios</span></div>
         </div>
         <dl class="taller-detalle">
-          <dt>Territorios</dt>
+          <dt>Departamentos</dt>
           <dd>Meta (24 asistentes), Guaviare (4), Arauca (3), Bogotá D.C. (3), Casanare (2) y Cundinamarca (2).</dd>
           <dt>Ciudades y municipios</dt>
           <dd>Villavicencio, Acacías y El Castillo (Meta); San José del Guaviare (Guaviare); Arauca (Arauca); Yopal (Casanare); Guayabetal y Quetame (Cundinamarca); Bogotá D.C.</dd>
@@ -208,11 +209,11 @@ toc: false
         <div class="taller-stats">
           <div><span class="taller-num">28</span><span class="taller-lbl">Asistentes</span></div>
           <div><span class="taller-num">21</span><span class="taller-lbl">Instituciones</span></div>
-          <div><span class="taller-num">6</span><span class="taller-lbl">Territorios</span></div>
+          <div><span class="taller-num">6</span><span class="taller-lbl">Departamentos</span></div>
           <div><span class="taller-num">12</span><span class="taller-lbl">Ciudades y municipios</span></div>
         </div>
         <dl class="taller-detalle">
-          <dt>Territorios</dt>
+          <dt>Departamentos</dt>
           <dd>Tolima (16 asistentes), Huila (4), Risaralda (3), Caldas (2), Quindío (2) y Bogotá D.C. (1).</dd>
           <dt>Ciudades y municipios</dt>
           <dd>Ibagué, Armero Guayabal, Cajamarca, Espinal y Líbano (Tolima); Neiva y Algeciras (Huila); Pereira (Risaralda); Manizales (Caldas); Armenia y Calarcá (Quindío); Bogotá D.C.</dd>
