@@ -22,6 +22,7 @@ toc: false
           <figure class="slide"><img src="images/diapositivas/d-08.jpg" alt="Diapositiva 7: Resultados esperados de la Red de Conocimiento" loading="lazy"></figure>
           <figure class="slide"><img src="images/diapositivas/d-09.jpg" alt="Diapositiva 8: Interacción de la Red con la Plataforma LMS" loading="lazy"></figure>
           <figure class="slide"><img src="images/diapositivas/d-10.jpg" alt="Diapositiva 9: Articulación de la Red de Conocimiento con otras redes" loading="lazy"></figure>
+          <figure class="slide"><img src="images/diapositivas/d-11.jpg" alt="Diapositiva 10: Información de contacto de la Red de Conocimiento" loading="lazy"></figure>
         </div>
         <div class="slide-controls">
           <button class="slide-btn" data-dir="-1" aria-label="Diapositiva anterior"><i class="bi bi-chevron-left"></i></button>
@@ -35,8 +36,9 @@ toc: false
           <button class="slide-dot" data-i="6" aria-label="Ir a la diapositiva 7"></button>
           <button class="slide-dot" data-i="7" aria-label="Ir a la diapositiva 8"></button>
           <button class="slide-dot" data-i="8" aria-label="Ir a la diapositiva 9"></button>
+          <button class="slide-dot" data-i="9" aria-label="Ir a la diapositiva 10"></button>
           </div>
-          <span class="slide-count"><span id="slide-n">1</span> / 9</span>
+          <span class="slide-count"><span id="slide-n">1</span> / 10</span>
           <button class="slide-btn" data-dir="1" aria-label="Diapositiva siguiente"><i class="bi bi-chevron-right"></i></button>
         </div>
       </div>
